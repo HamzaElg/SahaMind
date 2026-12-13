@@ -64,6 +64,11 @@ def make_classifier(
             class_weight=class_weight, random_state=random_state, n_jobs=2
         )
     if model_name == "hist_gradient_boosting":
+        if class_weight is not None:
+            raise ValueError(
+                "HistGradientBoostingClassifier does not support class_weight; "
+                "use explicit training sample_weight in a separate experiment."
+            )
         return HistGradientBoostingClassifier(
             max_iter=100, learning_rate=0.1, max_leaf_nodes=31,
             early_stopping=True, random_state=random_state
