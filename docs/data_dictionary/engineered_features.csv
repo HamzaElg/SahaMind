@@ -1,0 +1,15 @@
+﻿feature_name,source_variables,formula_or_rule,statistical_type,missing_value_policy,justification,limitations
+sleep_category,SLEPTIM1,short=1–6; reference=7–9; long=10–24 hours,ordinal,Missing SLEPTIM1 remains missing,Simplified exploratory sleep grouping,"Exploratory boundaries, not universal clinical recommendations"
+sleep_deviation,SLEPTIM1,abs(SLEPTIM1 - 8),numerical,Missing SLEPTIM1 remains missing,Distance from a simple reference point,Reference of 8 hours is a modeling simplification
+chronic_condition_count,"CVDINFR4, ASTHMA3, DIABETE4, BPHIGH6, HAVARTH4",Count code 1 Yes; require all five responses known,numerical,Missing if any source response is missing/unknown,Exploratory burden of confirmed reported conditions,Not a validated severity score; pregnancy/borderline codes are not counted
+low_income,INCOME3,"1 when INCOME3 <= 4 (< 25,000 USD), else 0",nominal,Missing INCOME3 remains missing,"Uses the CDC household-income category below 25,000 USD",US-specific threshold; not directly generalizable to Morocco
+unemployment,EMPLOY1,1 for codes 3 or 4 only,nominal,Missing EMPLOY1 remains missing,"Separates unemployed respondents from retirement, study and inability to work","Self-reported current status, not labor-market history"
+financial_healthcare_barrier,MEDCOST1,"1 when code 1 Yes, else 0",nominal,Missing MEDCOST1 remains missing,Direct indicator of cost-related access barrier,Does not measure all healthcare access barriers
+physical_health_category,PHYSHLTH,"zero_days, one_to_thirteen, fourteen_to_thirty",ordinal,Missing PHYSHLTH remains missing,Parallel grouped representation of physical-health days,Redundant with PHYSHLTH and exploratory only
+frequent_physical_distress,PHYSHLTH,"1 when PHYSHLTH >= 14, else 0",nominal,Missing PHYSHLTH remains missing,"Thresholded physical-health indicator, separate from mental target",Potentially redundant with PHYSHLTH
+bmi_category,_BMI5,"<18.5, 18.5–<25, 25–<30, >=30",ordinal,Missing _BMI5 remains missing,Conventional adult BMI grouping,"BMI is an imperfect population indicator, not an individual diagnosis"
+log1p__DRNKWK3,_DRNKWK3,"log1p(_DRNKWK3), drinks per week",numerical,Missing _DRNKWK3 remains missing,Candidate reduction of strong right skew,Candidate transformation; valid extreme values are retained
+log1p__FRUTSU1,_FRUTSU1,"log1p(_FRUTSU1), servings per day after Phase 2 decoding",numerical,Missing _FRUTSU1 remains missing,Candidate reduction of right skew,Units depend on CDC two-decimal decoding
+log1p__VEGESU1,_VEGESU1,"log1p(_VEGESU1), servings per day after Phase 2 decoding",numerical,Missing _VEGESU1 remains missing,Candidate reduction of right skew,Units depend on CDC two-decimal decoding
+short_sleep_low_income,"SLEPTIM1, INCOME3",1 when sleep_category=short and low_income=1,nominal,Missing if either source is missing,Small interpretable interaction for linear models,May be redundant for tree-based models
+physical_distress_inactivity,"PHYSHLTH, EXERANY2",1 when PHYSHLTH>=14 and EXERANY2=2 No,nominal,Missing if either source is missing,Combines physical distress with verified inactivity code,"Exploratory association, not a behavioral or clinical score"

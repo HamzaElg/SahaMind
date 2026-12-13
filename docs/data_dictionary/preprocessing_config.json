@@ -1,0 +1,85 @@
+{
+  "predictors": [
+    "_AGE80",
+    "SEXVAR",
+    "EDUCA",
+    "MARITAL",
+    "CHILDREN",
+    "INCOME3",
+    "EMPLOY1",
+    "RENTHOM1",
+    "MEDCOST1",
+    "PRIMINS2",
+    "PERSDOC3",
+    "_SMOKER3",
+    "_DRNKWK3",
+    "EXERANY2",
+    "_BMI5",
+    "_FRUTSU1",
+    "_VEGESU1",
+    "SLEPTIM1",
+    "PHYSHLTH",
+    "GENHLTH",
+    "CVDINFR4",
+    "ASTHMA3",
+    "DIABETE4",
+    "BPHIGH6",
+    "HAVARTH4",
+    "DIFFWALK"
+  ],
+  "numerical_features": [
+    "_AGE80",
+    "CHILDREN",
+    "_DRNKWK3",
+    "_BMI5",
+    "_FRUTSU1",
+    "_VEGESU1",
+    "SLEPTIM1",
+    "PHYSHLTH"
+  ],
+  "nominal_features": [
+    "SEXVAR",
+    "MARITAL",
+    "EMPLOY1",
+    "RENTHOM1",
+    "MEDCOST1",
+    "PRIMINS2",
+    "PERSDOC3",
+    "_SMOKER3",
+    "EXERANY2",
+    "CVDINFR4",
+    "ASTHMA3",
+    "DIABETE4",
+    "BPHIGH6",
+    "HAVARTH4",
+    "DIFFWALK"
+  ],
+  "ordinal_features": [
+    "EDUCA",
+    "INCOME3",
+    "GENHLTH"
+  ],
+  "configurations": {
+    "standard": {
+      "numeric_imputation": "median",
+      "numeric_scaling": "StandardScaler",
+      "categorical_imputation": "constant __MISSING__",
+      "categorical_encoding": "OneHotEncoder(handle_unknown=ignore)"
+    },
+    "robust": {
+      "numeric_imputation": "median",
+      "numeric_scaling": "RobustScaler",
+      "categorical_imputation": "constant __MISSING__",
+      "categorical_encoding": "OneHotEncoder(handle_unknown=ignore)"
+    },
+    "tree": {
+      "numeric_imputation": "median",
+      "numeric_scaling": "none",
+      "categorical_imputation": "constant __MISSING__",
+      "categorical_encoding": "OneHotEncoder(handle_unknown=ignore)"
+    }
+  },
+  "ordinal_demo": "OrdinalEncoder with explicit CDC orders; missing and unknown = -1",
+  "fit_scope": "training partition only",
+  "final_test_used": false
+}
