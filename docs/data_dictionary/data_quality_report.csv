@@ -1,9 +1,9 @@
 ﻿variable_name,description,missing_pct_before_decoding,missing_pct_after_decoding,special_missing_codes,final_decision
 INCOME3,INCOME LEVEL,2.0041666900645216,19.949011393819596,"[77, 99]","Retenue : catégories de revenu, sans les traiter comme une mesure continue."
-_VEGESU1,TOTAL VEGETABLES CONSUMED PER DAY,15.029003981379052,15.029003981379052,[99900],Retenue : consommation de légumes ; valeurs extrêmes conservées.
-_FRUTSU1,TOTAL FRUITS CONSUMED PER DAY,13.03943755299614,13.03943755299614,[99900],Retenue : consommation de fruits ; valeurs extrêmes conservées.
-_BMI5,COMPUTED BODY MASS INDEX,9.142571555320952,9.142571555320952,[9999],Retenue : BMI disponible ; transformation d’échelle déterministe.
-_DRNKWK3,COMPUTED NUMBER OF DRINKS OF ALCOHOL BEV,0.0,8.082367937825346,[99900],Retenue : fréquence hebdomadaire dérivée.
+_VEGESU1,TOTAL VEGETABLES CONSUMED PER DAY,15.029003981379052,15.029003981379052,[],Retenue : légumes/jour ; valeurs extrêmes conservées.
+_FRUTSU1,TOTAL FRUITS CONSUMED PER DAY,13.03943755299614,13.03943755299614,[],Retenue : fruits/jour ; valeurs extrêmes conservées.
+_BMI5,COMPUTED BODY MASS INDEX,9.142571555320952,9.142571555320952,[],Retenue : 9 999 est une valeur BMI valide selon le codebook.
+_DRNKWK3,COMPUTED NUMBER OF DRINKS OF ALCOHOL BEV,0.0,8.082367937825346,[99900],Retenue : valeur calculée en boissons par semaine.
 SLEPTIM1,HOW MUCH TIME DO YOU SLEEP,6.387614485705782,7.66092576890032,"[77, 99]",Retenue : sommeil collectable ; variable trouvée dans le codebook.
 _SMOKER3,COMPUTED SMOKING STATUS,0.0,5.7988308559684185,[9],Retenue : statut tabagique dérivé.
 DIFFWALK,DIFFICULTY WALKING OR CLIMBING STAIRS,4.080492365747786,4.492668983990251,"[7, 9]",Retenue : difficulté à marcher.
@@ -14,7 +14,7 @@ EMPLOY1,EMPLOYMENT STATUS,0.7552827677603761,1.9805816519634545,[9],Retenue : si
 BPHIGH6,EVER TOLD BLOOD PRESSURE HIGH,0.7347862465534959,1.1927290696825565,"[7, 9]",Retenue : hypertension déclarée.
 MARITAL,MARITAL STATUS,0.0014038713155397325,1.0975465944889626,[9],Retenue : statut familial.
 RENTHOM1,OWN OR RENT HOME,0.002246194104863572,1.01724515524009,"[7, 9]",Retenue : statut de logement.
-PERSDOC3,HAVE PERSONAL HEALTH CARE PROVIDER?,0.000561548526215893,0.9815868238253809,"[7, 9]",Retenue : médecin ou professionnel habituel.
+PERSDOC3,HAVE PERSONAL HEALTH CARE PROVIDER?,0.000561548526215893,0.9815868238253809,"[7, 9]",Retenue : catégorie 3 « No » est valide selon le codebook.
 CVDINFR4,EVER DIAGNOSED WITH HEART ATTACK,0.0008423227893238394,0.6272497037831525,"[7, 9]",Retenue : antécédent d’infarctus.
 EDUCA,EDUCATION LEVEL,0.0014038713155397325,0.6042262142083008,[9],Retenue : niveau d’éducation ordinal.
 HAVARTH4,TOLD HAVE ARTHRITIS,0.0008423227893238394,0.5943991149995227,"[7, 9]",Retenue : arthrite déclarée.
