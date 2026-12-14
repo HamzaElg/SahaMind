@@ -9,4 +9,4 @@
 - Les features physiques catégorisées sont potentiellement redondantes avec PHYSHLTH ; BMI/sommeil et les logarithmes conservent leur source originale.
 - Les relations descriptives par groupe ne sont pas causales et aucune amélioration prédictive n’est conclue.
 
-Artefacts : C:\Users\Mez Work\Documents\Projects\SahaMind\docs\data_dictionary\engineered_features.csv, C:\Users\Mez Work\Documents\Projects\SahaMind\docs\data_dictionary\feature_engineering_config.json, C:\Users\Mez Work\Documents\Projects\SahaMind\data\processed\feature_engineering_preprocessing_training_only.joblib.
+Artefacts : `docs/data_dictionary/engineered_features.csv`, `docs/data_dictionary/feature_engineering_config.json`, `data/processed/feature_engineering_preprocessing_training_only.joblib`.

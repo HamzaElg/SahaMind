@@ -28,9 +28,12 @@ def prepare_feature_frame(frame, categorical_features: Sequence[str]):
     """
     prepared = frame.copy()
     for name in categorical_features:
-        prepared[name] = prepared[name].map(
-            lambda value: np.nan if pd.isna(value) else str(value)
-        )
+        # Force object dtype before replacing pandas ``pd.NA``. Without this
+        # step, nullable integer/string columns may preserve ``pd.NA`` and
+        # newer sklearn imputers cannot evaluate its boolean value.
+        prepared[name] = prepared[name].astype(object)
+        prepared[name] = prepared[name].where(prepared[name].notna(), np.nan)
+        prepared[name] = prepared[name].map(lambda value: np.nan if pd.isna(value) else str(value))
     return prepared
 
 

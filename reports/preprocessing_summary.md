@@ -12,4 +12,4 @@
 - Aucun outlier n’a été supprimé ou capé ; les distributions asymétriques restent à traiter éventuellement en Phase 5.
 - Limites : données auto-déclarées et transversales, manquants structurels, plan d’enquête complexe et absence d’imputation statistiquement optimisée.
 
-Artefacts : C:\Users\Mez Work\Documents\Projects\SahaMind\data\processed\split_positions.csv, C:\Users\Mez Work\Documents\Projects\SahaMind\docs\data_dictionary\preprocessing_config.json, C:\Users\Mez Work\Documents\Projects\SahaMind\data\processed\preprocessor_standard_training_only.joblib.
+Artefacts : `data/processed/split_positions.csv`, `docs/data_dictionary/preprocessing_config.json`, `data/processed/preprocessor_standard_training_only.joblib`.
