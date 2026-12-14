@@ -1,0 +1,3 @@
+cluster,n_observations,mean_mental_health_days,median_mental_health_days,frequent_distress_prevalence,frequent_distress_prevalence_pct
+0,8713,5.035808561918972,0.0,0.1579249397452083,15.79249397452083
+1,9287,4.125767201464413,0.0,0.132766232367826,13.2766232367826
