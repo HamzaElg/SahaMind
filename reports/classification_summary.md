@@ -20,7 +20,7 @@ Le meilleur classement selon l'Average Precision est HistGradientBoosting enhanc
 
 ## Pondération et seuil
 
-La pondération équilibrée de la régression logistique enhanced a augmenté le rappel à 0.7076, mais réduit la précision à 0.3315 et augmente le Brier score à 0.1750. HistGradientBoosting ne supportant pas `class_weight` dans cette version, aucune pondération de classe n'a été appliquée à ce modèle.
+La pondération équilibrée de la régression logistique enhanced a augmenté le rappel à 0.7076, mais réduit la précision à 0.3315 et augmente le Brier score à 0.1750. Après vérification de la signature installée (`scikit-learn 1.10.0`), HistGradientBoosting accepte bien `class_weight` : l'expérience enhanced pondérée obtient AP 0.4651, rappel 0.7165 et précision 0.3295, contre AP 0.4665 sans pondération. Le modèle et le seuil sélectionnés restent donc inchangés.
 
 Le seuil provisoire choisi pour HistGradientBoosting enhanced est 0.10, car il maximise F2 sur la validation : précision 0.2779, rappel 0.8031, spécificité 0.6501, F2 0.5828, ROC-AUC 0.8087, Average Precision 0.4665. La matrice correspondante est : TN=38 933, FP=20 959, FN=1 977, TP=8 066. Ce seuil est un choix exploratoire et devra être réévalué sans utiliser la validation comme test final.
 

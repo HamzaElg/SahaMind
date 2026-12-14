@@ -1,0 +1,6 @@
+task,model,split,primary_metric,value
+binary_classification,hist_gradient_boosting_enhanced,final_test,average_precision,0.4607988356954644
+binary_classification,hist_gradient_boosting_enhanced,final_test,roc_auc,0.8095479343393747
+regression,hist_gradient_boosting_enhanced,final_test,mae,4.769700186281931
+regression,dummy_median,final_test,mae,4.539243583327376
+clustering,kmeans,train_sample,silhouette,0.1083

@@ -1,0 +1,229 @@
+{
+  "input_columns": [
+    "_AGE80",
+    "SEXVAR",
+    "EDUCA",
+    "MARITAL",
+    "CHILDREN",
+    "INCOME3",
+    "EMPLOY1",
+    "RENTHOM1",
+    "MEDCOST1",
+    "PRIMINS2",
+    "PERSDOC3",
+    "_SMOKER3",
+    "_DRNKWK3",
+    "EXERANY2",
+    "_BMI5",
+    "_FRUTSU1",
+    "_VEGESU1",
+    "SLEPTIM1",
+    "PHYSHLTH",
+    "GENHLTH",
+    "CVDINFR4",
+    "ASTHMA3",
+    "DIABETE4",
+    "BPHIGH6",
+    "HAVARTH4",
+    "DIFFWALK"
+  ],
+  "features": [
+    {
+      "variable_name": "_AGE80",
+      "description": "IMPUTED AGE VALUE COLLAPSED ABOVE 80",
+      "statistical_type": "numerical",
+      "valid_values_or_ranges": "1–80; 80 = 80 ans ou plus",
+      "special_missing_codes": "[99]"
+    },
+    {
+      "variable_name": "SEXVAR",
+      "description": "SEX OF RESPONDENT",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–2",
+      "special_missing_codes": "[9]"
+    },
+    {
+      "variable_name": "EDUCA",
+      "description": "EDUCATION LEVEL",
+      "statistical_type": "ordinal",
+      "valid_values_or_ranges": "1–6",
+      "special_missing_codes": "[9]"
+    },
+    {
+      "variable_name": "MARITAL",
+      "description": "MARITAL STATUS",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–6",
+      "special_missing_codes": "[9]"
+    },
+    {
+      "variable_name": "CHILDREN",
+      "description": "NUMBER OF CHILDREN IN HOUSEHOLD",
+      "statistical_type": "numerical",
+      "valid_values_or_ranges": "1–87; 88 = aucun enfant",
+      "special_missing_codes": "[99]"
+    },
+    {
+      "variable_name": "INCOME3",
+      "description": "INCOME LEVEL",
+      "statistical_type": "ordinal",
+      "valid_values_or_ranges": "1–11",
+      "special_missing_codes": "[77, 99]"
+    },
+    {
+      "variable_name": "EMPLOY1",
+      "description": "EMPLOYMENT STATUS",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–8",
+      "special_missing_codes": "[9]"
+    },
+    {
+      "variable_name": "RENTHOM1",
+      "description": "OWN OR RENT HOME",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–3",
+      "special_missing_codes": "[7, 9]"
+    },
+    {
+      "variable_name": "MEDCOST1",
+      "description": "COULD NOT AFFORD TO SEE DOCTOR",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–2",
+      "special_missing_codes": "[7, 9]"
+    },
+    {
+      "variable_name": "PRIMINS2",
+      "description": "WHAT IS YOUR CURRENT PRIMARY SOURCE OF H",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–10; 88 = aucune couverture",
+      "special_missing_codes": "[77, 99]"
+    },
+    {
+      "variable_name": "PERSDOC3",
+      "description": "HAVE PERSONAL HEALTH CARE PROVIDER?",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–3",
+      "special_missing_codes": "[7, 9]"
+    },
+    {
+      "variable_name": "_SMOKER3",
+      "description": "COMPUTED SMOKING STATUS",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–4",
+      "special_missing_codes": "[9]"
+    },
+    {
+      "variable_name": "_DRNKWK3",
+      "description": "COMPUTED NUMBER OF DRINKS OF ALCOHOL BEV",
+      "statistical_type": "numerical",
+      "valid_values_or_ranges": "0 ou 1–98 999 boissons/semaine",
+      "special_missing_codes": "[99900]"
+    },
+    {
+      "variable_name": "EXERANY2",
+      "description": "EXERCISE IN PAST 30 DAYS",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–2",
+      "special_missing_codes": "[7, 9]"
+    },
+    {
+      "variable_name": "_BMI5",
+      "description": "COMPUTED BODY MASS INDEX",
+      "statistical_type": "numerical",
+      "valid_values_or_ranges": "1–9 999; deux décimales implicites",
+      "special_missing_codes": "[]"
+    },
+    {
+      "variable_name": "_FRUTSU1",
+      "description": "TOTAL FRUITS CONSUMED PER DAY",
+      "statistical_type": "numerical",
+      "valid_values_or_ranges": "0–99 998; deux décimales implicites",
+      "special_missing_codes": "[]"
+    },
+    {
+      "variable_name": "_VEGESU1",
+      "description": "TOTAL VEGETABLES CONSUMED PER DAY",
+      "statistical_type": "numerical",
+      "valid_values_or_ranges": "0–99 998; deux décimales implicites",
+      "special_missing_codes": "[]"
+    },
+    {
+      "variable_name": "SLEPTIM1",
+      "description": "HOW MUCH TIME DO YOU SLEEP",
+      "statistical_type": "numerical",
+      "valid_values_or_ranges": "1–24 heures",
+      "special_missing_codes": "[77, 99]"
+    },
+    {
+      "variable_name": "PHYSHLTH",
+      "description": "NUMBER OF DAYS PHYSICAL HEALTH NOT GOOD",
+      "statistical_type": "numerical",
+      "valid_values_or_ranges": "1–30; 88 = aucun jour",
+      "special_missing_codes": "[77, 99]"
+    },
+    {
+      "variable_name": "GENHLTH",
+      "description": "GENERAL HEALTH",
+      "statistical_type": "ordinal",
+      "valid_values_or_ranges": "1–5",
+      "special_missing_codes": "[7, 9]"
+    },
+    {
+      "variable_name": "CVDINFR4",
+      "description": "EVER DIAGNOSED WITH HEART ATTACK",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–2",
+      "special_missing_codes": "[7, 9]"
+    },
+    {
+      "variable_name": "ASTHMA3",
+      "description": "EVER TOLD HAD ASTHMA",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–2",
+      "special_missing_codes": "[7, 9]"
+    },
+    {
+      "variable_name": "DIABETE4",
+      "description": "(EVER TOLD) YOU HAD DIABETES",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–4",
+      "special_missing_codes": "[7, 9]"
+    },
+    {
+      "variable_name": "BPHIGH6",
+      "description": "EVER TOLD BLOOD PRESSURE HIGH",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–4",
+      "special_missing_codes": "[7, 9]"
+    },
+    {
+      "variable_name": "HAVARTH4",
+      "description": "TOLD HAVE ARTHRITIS",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–2",
+      "special_missing_codes": "[7, 9]"
+    },
+    {
+      "variable_name": "DIFFWALK",
+      "description": "DIFFICULTY WALKING OR CLIMBING STAIRS",
+      "statistical_type": "nominal",
+      "valid_values_or_ranges": "1–2",
+      "special_missing_codes": "[7, 9]"
+    }
+  ],
+  "missing_values": "accepted; handled by saved feature engineering and preprocessing",
+  "classification_output": {
+    "probability_column": "frequent_mental_distress_probability",
+    "decision_column": "frequent_mental_distress_prediction",
+    "threshold": 0.1
+  },
+  "regression_output": {
+    "column": "mental_health_days_prediction",
+    "range": [
+      0,
+      30
+    ],
+    "rounding": false
+  },
+  "disclaimer": "Démonstration académique ; pas de diagnostic, pas de prédiction future, pas de validation marocaine."
+}

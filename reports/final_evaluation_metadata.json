@@ -1,0 +1,74 @@
+{
+  "evaluation_date": "2026-12-14",
+  "dataset": "data/interim/brfss2025_validated.parquet",
+  "split_file": "data/processed/split_positions.csv",
+  "test_rows": 69935,
+  "threshold": 0.1,
+  "classification_metrics": {
+    "split": "final_test",
+    "threshold": 0.1,
+    "accuracy": 0.6723814971044542,
+    "balanced_accuracy": 0.7270835256685748,
+    "precision": 0.27821051905976424,
+    "recall": 0.803823939454292,
+    "specificity": 0.6503431118828578,
+    "f1": 0.4133551823023351,
+    "f2": 0.58338874273655,
+    "negative_predictive_value": 0.9518584589819408,
+    "roc_auc": 0.8095479343393747,
+    "average_precision": 0.4607988356954644,
+    "brier_score": 0.09834933618477315,
+    "false_positive_rate": 0.34965688811714224,
+    "false_negative_rate": 0.19617606054570802,
+    "tn": 38951,
+    "fp": 20942,
+    "fn": 1970,
+    "tp": 8072,
+    "positive_prevalence": 0.14359047687138057
+  },
+  "regression_metrics": [
+    {
+      "model": "selected_hist_gradient_boosting",
+      "prediction_policy": "clip_0_30",
+      "mae": 4.769700186281931,
+      "mse": 54.21069899405187,
+      "rmse": 7.362791521838159,
+      "r2": 0.24609743885611124,
+      "mean_signed_error": -0.015256451969720015
+    },
+    {
+      "model": "dummy_mean",
+      "prediction_policy": "training_mean",
+      "mae": 6.064069575035533,
+      "mse": 71.90686834380868,
+      "rmse": 8.479791762997998,
+      "r2": -1.3505485685350038e-06,
+      "mean_signed_error": 0.009854622617220556
+    },
+    {
+      "model": "dummy_median",
+      "prediction_policy": "training_median",
+      "mae": 4.539243583327376,
+      "mse": 92.5115035390005,
+      "rmse": 9.618290052758883,
+      "r2": -0.2865478724223234,
+      "mean_signed_error": -4.539243583327376
+    }
+  ],
+  "model_checksums": {
+    "classification": "c7b58fb5d6c845ce3135961dc0b73bbc38d8e518b2e5243e70bcb7fc07a1b2ff",
+    "regression": "0e6af7c67da289d52974ba0c40abd0a40249fada7588444927f013a1a5077c10",
+    "clustering": "d2ebe8e1d86a144b46b21fd9a4121cc01a5a220a84751d85017880448a7df437"
+  },
+  "versions": {
+    "python": "3.14.2",
+    "sklearn": "1.10.0"
+  },
+  "no_refit": true,
+  "limitations": [
+    "US BRFSS cross-sectional self-report",
+    "unweighted sample metrics",
+    "no Moroccan external validation",
+    "not a clinical tool"
+  ]
+}

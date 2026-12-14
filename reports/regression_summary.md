@@ -43,6 +43,6 @@ La sous-estimation du groupe 14–30 jours est importante. La MAE globale doit d
 
 ## Expériences optionnelles et Phase 6
 
-La transformation log1p de la cible et la régression en deux parties ont été omises pour respecter le temps disponible et éviter de produire une comparaison partielle. La vérification Phase 6 a confirmé que `HistGradientBoostingClassifier` ne supporte pas `class_weight` : l'ancien comportement silencieux a été remplacé par une erreur explicite. Le modèle binaire sélectionné et le seuil 0,10 restent inchangés.
+La transformation log1p de la cible et la régression en deux parties ont été omises pour respecter le temps disponible et éviter de produire une comparaison partielle. La vérification Phase 6 avec `scikit-learn 1.10.0` a confirmé que la signature de `HistGradientBoostingClassifier` contient `class_weight`. Le module transmet désormais réellement ce paramètre. L'expérience enhanced pondérée obtient une AP de 0,4651 contre 0,4665 sans pondération ; le modèle binaire sélectionné et le seuil 0,10 restent inchangés.
 
 Les résultats sont provisoires, sans évaluation du test final, sans poids d'enquête et sans validité clinique. Les données sont transversales et auto-déclarées ; le modèle n'est ni un diagnostic ni une prédiction de maladie future.
